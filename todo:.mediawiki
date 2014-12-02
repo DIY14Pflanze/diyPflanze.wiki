@@ -1,5 +1,5 @@
 *Linuxboard	
-** Futro S550 mit Zigbee	->  [Ich bräuchte noch Hardware]
+** Futro S550 mit Zigbee
 ** BananaPI -> Im Zulauf
 
 *Auswerten des Feuchtesensors	-> 3 Sensoren	 http://www.ebay.de/itm/171360589317

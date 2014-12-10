@@ -1,6 +1,6 @@
 ==Vorhandene Hardware ==
 ===Ventil:===
-*[www.ebay.de/itm/271132849704]
+* [www.ebay.de/itm/271132849704]
 
 ===Arduino (Ersatz):===
 * 2x Arduino Uno 
@@ -13,7 +13,7 @@
 
 ==Bestellte Hardware:==
 ===Ventil:===
-*[http://www.ebay.de/itm/141354383814]
+* [http://www.ebay.de/itm/141354383814]
 
 
 

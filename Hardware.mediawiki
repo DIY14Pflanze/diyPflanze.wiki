@@ -1,0 +1,20 @@
+==Vorhandene Hardware ==
+===Ventil:===
+*[www.ebay.de/itm/271132849704]
+
+===Arduino (Ersatz):===
+* 2x Arduino Uno 
+
+
+===Arduino Shields:===
+* 2x ZigBee 
+* 2x Wireless expansion (für das Zigbee)
+
+
+==Bestellte Hardware:==
+===Ventil:===
+*[http://www.ebay.de/itm/141354383814]
+
+
+
+

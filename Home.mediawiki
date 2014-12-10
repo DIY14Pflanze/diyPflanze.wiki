@@ -1,6 +1,0 @@
-# Welcome to the diyPflanze wiki!
-[[done]]
-
-[[todo]]
-
-[[Hardware]]

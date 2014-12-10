@@ -2,3 +2,5 @@
 [[done]]
 
 [[todo]]
+
+[[Hardware]]

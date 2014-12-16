@@ -4,6 +4,7 @@
 
 ===Arduino (Ersatz):===
 * 2x Arduino Uno 
+* Mega Clone
 
 
 ===Arduino Shields:===

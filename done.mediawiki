@@ -3,4 +3,6 @@
 *Zigbee ist getestet.
 *gitHub-Account ist angelegt.
 *3D-Drucker getestet.
+*Erste Testplatiene wurde geätzt und die ersten Bauteile wurden angebracht.
+
 

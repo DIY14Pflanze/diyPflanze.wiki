@@ -2,6 +2,9 @@
 ===Ventil:===
 * [www.ebay.de/itm/271132849704]
 
+===Ventil:===
+* [http://www.ebay.de/itm/141354383814]
+
 ===Arduino (Ersatz):===
 * 2x Arduino Uno 
 * Mega Clone
@@ -12,12 +15,11 @@
 * 2x Wireless expansion (für das Zigbee)
 
 
-==Bestellte Hardware:==
-===Ventil:===
-* [http://www.ebay.de/itm/141354383814]
-
-===Wassersensor===
+===3 Wassersensoren===
 * [[http://www.ebay.de/itm/171360589317]]
+
+
+
 
 
 

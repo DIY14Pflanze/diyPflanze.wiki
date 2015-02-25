@@ -1,0 +1,1 @@
+![](http://faui7pi.informatik.uni-erlangen.de/mediawiki/images/a/aa/Kleiner_Beh%C3%A4lter_LaserCutter.png)

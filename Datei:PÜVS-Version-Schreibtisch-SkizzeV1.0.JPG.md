@@ -1,0 +1,1 @@
+![](http://faui7pi.informatik.uni-erlangen.de/mediawiki/index.php/Datei:P%C3%9CVS_Version_Schreibtisch_SkizzeV1.0.JPG)

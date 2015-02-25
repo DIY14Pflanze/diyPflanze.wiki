@@ -89,7 +89,7 @@ Einstellrad oder Potiometer wäre von Vorteil um Böden zu Kalibrieren.
 Aufgrund der Größe des Wassertanks ist hier ein 3D-Drucken zu langwierig und aufwändig.
 Ein Gefäß aus dem Laser-Cutter muss noch getestet werde.
 
-[[Datei:Kleiner_Beh%C3%A4lter_LaserCutter.png|miniatur|800px|ohne|Zeichnung eines kleinen Behälters für den Lasercutter (4 mm Material)]]
+[[Datei:Kleiner_Behälter_LaserCutter.png|miniatur|800px|ohne|Zeichnung eines kleinen Behälters für den Lasercutter (4 mm Material)]]
 
 
 ===Software===

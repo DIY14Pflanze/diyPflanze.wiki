@@ -1,0 +1,109 @@
+= Grundidee des Projekts =
+
+Entwicklung eines fleixiblen Systems zur automatisierten Regelung der Wasserversorgung von Pflanzen basierend
+auf einer umfassenden Messwerterfassung (Temperatur, Luftqualität, Erdfeuchtigkeit, Sonneneinstrahlung) sowie
+Zugriff auf die Messdaten per WLAN.
+
+==Motivation==
+
+Ein jeder kennt die Situation: Man freut sich auf den bevorstehenden Urlaub - zwei Wochen Sonne, Strand und Palmen. Zu klären bleibt wie jedes Mal das leidige Thema wer sich in der Zwischenzeit um den botanischen Bestand in den eigenen vier Wänden kümmert. Die erste Möglichkeit sind ganz klar Freunde, die man mit dieser verantwortungsvollen Aufgabe betreuen könnte. Sind diese aber hinsichtlich der Pflanzenpflege in etwa so gewissenhaft wie der durchschnittliche Student eben ist, so ist das Schicksal heimischen Flora besiegelt. Eine, zugegebenermaßen sehr triviale Alternative besteht darin, die Pflanzen bewusst ihrem Schicksal zu überlassen und dabei das Gesetz des Stärkeren beziehungsweise des Ausdauernderen walten zu lassen. Diese darwinistische Variante im Sinne der natürlichen Selektion ist jedoch eine suboptimale Vorgehensweise, wenn man den Fortbestand der Gewächse wünscht. Da beide der genannten Alternativen mit enormen Risiken behaftet sind, sind diese sehr bedingt beziehungsweise nicht geeignet. Abhilfe bezüglich dieser misslichen Situation bietet ein autonomes Überwachungs- und Versorgungssystem. Dieses überwacht relevante Umgebungsparameter und übernimmt in Abhängigkeit dieser die Versorgung der Pflanzen.
+
+==Stand der Dinge==
+
+Es besteht bereits ein System Namens [http://www.botanicalls.com/kits/ Botanicalls] welches auf der Entwicklungsumgebung [http://arduino.cc/ Arduino] basiert. Ziel von Botanicalls ist es die Kommunikation zwischen Pflanze und Mensch zu ermöglichen. Das Botanicalls-Kit überwacht die Erdfeuchtigkeit und versendet per Twitter eine SMS, wenn diese zu gering ist - folglich die Aktion des Menschen gefragt ist. Botanicalls verwendet eine dauerhafte Stromversorgung per Netzteil. Ein Ethernet-Modul ermöglicht die Kommunikation mit einem Router und somit das Versenden von Nachrichten per Twitter. Die Erdfeuchtigkeit wird durch den Widerstand zwischen zwei metallischen Stäben, welche gleichzeitig zur Befestigung der Sensoreinheit dienen, bestimmt.
+
+==Angestrebte Erweiterungem==
+
+Ausgehend von verfügbaren Systemen sind die Integration folgender Erweiterungen in das PÜVS angedacht:
+
+===Messung der Luftqualität===
+
+Zur Messung der Luftqualität wird ein Sensor verwendet, welcher in der Lage ist flüchtige organische Verbindungen zu detektiert. Ein solcher ist, wie im Artikel [http://www.heise.de/hardware-hacks/artikel/Wider-dem-Mief-2235138.html "Wider dem Mief"] auf der der Seite heise.de beschrieben, in den Raumauffrischern des Herstellers Airwick enthalten, welcher mit einem Preis von rund 10€ durchaus erschwinglich ist. Flüchtige organische Verbindungen - darunter fallen Abgase, Alkoholdämpfe und natürlich auch Ausdünstungen der Dekomposition von Lebewesen - lassen sich hiermit detektieren. Die Funktion dieses Sensors basiert auf einer Widerstandsänderung in Abhängigkeit oxidierender Substanzen am Heizdraht des Sensors. Laut Hersteller erreicht dieser Temperaturen von 320°C wobei eine Spannung von  2,7V anliegt sowie ein Strom von 41mA fließt.
+
+=== Messung der Temperatur und Sonneneinstrahlung ===
+
+Die Messungen Sonneneinstrahlung ließe sich mittels Optosensoren einfach realisieren, ebenso die Messung der (Raum-)Temperatur mit entsprechenden Sensoren.
+
+= Mögliche Konkretisierungen =
+
+Im Laufe der ersten Überlegungen und Recherchen kristallisierten sich zwei Realsierungs-Optionen des Pflanzenüberwachungs- und Versorgungssystems (PÜVS) heraus, welche jeweils verschiedene Aspekte, abhängig von der Anzahl zu versorgender Pflanzen und der damit verbunden Systemkonfiguration, fokusieren. Die folgend näher beschriebenen Varianten sind somit auf ihren Einsatzzweck hin ausgelegt und optimiert.
+
+== Variante 1: Schreibtischversion ==
+
+'''Grundidee der Version Schreibtisch'''
+
+Diese Version des Pflanzenüberwachungs- und Versorgungssystems basiert auf dem Gedanken, jede Pflanze mit einem unabhängigen System zu versorgen. Dementsprechend wird pro zu versorgender Pflanze ein Exemplar der Version Schreibtisch benötigt. 
+
+'''Funktion'''
+
+Überwacht wird die Erdfeuchtigkeit anhand eines kapazitiven Sensors. Weiter lässt sich die Dauer der Messintervalle bezüglich der Erdfeuchtigkeit in Abhängigkeit der Sonneneinstrahlung, erfasst durch einen Optosensor, überwachen. Bei geringer Sonneneinstrahlung z.B. nachts werden die Messintervalle ausgeweitet um so Energie zu sparen. In Abhängigkeit der erfassten Parameter wird ein Ventil angesteuert über welches die Erdfeuchtigkeit geregelt wird. Die erfassten Messdaten sollten weiter über das Internet (WLAN o.ä.) abrufbar sein. Die Stromversorgung wird entweder durch USB oder einen 9V-Block erfolgen.
+Der Erdfeuchtigkeitssensor soll relativ tief in das Erdreich eindringen und so die Feuchtigkeit in tieferen Erdschichten messen. In Kombination dazu soll die Bewässerung an der Oberfläche erfolgen. Hierbei soll durch die Verteilung des Gießwassers an der Erdoberfläche durch das verzögerte Versickern eine möglichst homogene Feuchtigkeitsverteilung erreicht werden. Bei direkter Bewässerung der Wurzel durch einen Wasserkanal bzw. -Röhrchen würde es auf Grund der sehr geringen Fläche (Querschnitts) zu einem Rückstau des Wassers in Folge der verzögerten Versickerung sowie einer stark lokalisierten Bewässerung und damit inhomogenen Erdfeuchtigkeitsverteilung kommen.
+
+'''Herstellung'''
+
+Bei der Herstellung der Version Schreibtisch steht das 3D-Drucken im Vordergrund. Dieses ermöglicht bei der hier behandelten Version die Integration der kapazitiven Sensorelemente, welche neben der Sensorfunktion auch der Kraftübertragung dienen, der im Gehäuseinneren Verlaufenden Kabel- bzw. Drahtschächte für das Kontaktieren des Sensors und der Platine sowie die Integration einer Wasserflussrinne in das eigentliche, zur mechanischen Kräfteübertragung genutzte Gehäuse. Die Dosierung des Wassers soll über ein entsprechendes (Magnet-) Ventil erfolgen. Weiter lässt sich die Halterung des Ventils im Inneren des Vorratsbehälters (Vgl. SkizzeV1.0) sowie ein Kabelkanal für dessen Anschluss bereits bei Herstellung des Gehäuses integrieren. Diese hochgradig integrale Bauweise, welche das 3D-Druckverfahren ermöglicht, ist das wesentliche Kennzeichen dieser Version.
+
+'''Herausforderungen'''
+
+Auf Grund der Bauteilgeometrie sowie der, vor allem durch das im Vorratsbehälter befindliche Wasservolumen kann es vor allem bei sehr kleinen Pflanzen bzw. Pflanzen mit kleinen, leichten Blumentöpfen auf Grund der Gewichtskraft zum Umfallen der Pflanze kommen. Diesbezüglich bedarf es einer Justierung des Schwerpunkts, sprich des Vorratsbehälters, in Richtung der Pflanzenhochachse. Eine Alternative wäre die Verwendung eines zusätzlich montierbaren Sützfußes.
+
+[[Datei:PÜVS Version Schreibtisch SkizzeV1.0.JPG]]
+
+== Variante 2: XXL - Version==
+
+
+Hier soll eine Pumpe verwendet werden und es werden mit einem System mehrere Pflanzen versorgt. 
+Ein Kanister mit 5/10 Litern Fassungsvermögen steht auf der selben Ebene  wie die Pflanzen. 
+Falls eine Pumpe gefunden wird die den Fluss sperrt ist der Standort egal. 
+An jede Pflanze kommt ein Schlauch, über den sowohl der Wassertransport als auch die Verkabelung des Sensors erfolgt (evtl. Wasserschlauch und ummantelte Kabel in einem größeren Schlauch). 
+Im Gehäuse befindet sich eine Ventilsteuerung oder mehrere Pumpen, die je nach Signal eine der Pflanzen gießt. Damit Wassermenge, die die Pumpe transportiert pro Zeiteinheit gleich ist, wird immer nur eine Pflanze gegossen. Gießanfragen der anderen Pflanzen werden registriert und sequentiell abgearbeitet.
+
+===Elektronik===
+Ein Microcontroller soll als Steuerzentrale dienen.
+Für den Anfang auf Basis der Arduino Plattform.
+Kommunikation mit WLAN oder anderem Funkstandart
+
+
+====Aktoren====
+*eine Pumpe oder pro Pflanze eine Pumpe
+'''optional:'''
+*Display 
+
+====Sensorik====
+*resistiver Bodenfeuchtigkeitsmesser
+*Echtzeituhr
+*Potentiometer/Stellrad
+'''optinal:'''
+*kapazitiver Bodenfeuchtigkeitsmesser
+*Helligkeit
+*Luftqualität
+*Temperatur
+
+Eine resistiver Wiederstandsmesstung ist deutlich einfacher als eine Kapazität genau zu bestimmen.
+Eine Echtzeituhr wäre sinnvoll damit die Gießanlage nur in einer bestimmten Zeit Lärm macht.
+Aus der Helligkeit und der Temperatur kann au den verbrauch geschlossen werden.evtl Warnung falls Verbrauchswerte nicht mit Bodenfeuchtigkeit zusammenpasst oder die Pflanze durch die Sonne zu heiß werden könnte.
+Einstellrad oder Potiometer wäre von Vorteil um Böden zu Kalibrieren.
+
+
+===Mechanik===
+Aufgrund der Größe des Wassertanks ist hier ein 3D-Drucken zu langwierig und aufwändig.
+Ein Gefäß aus dem Laser-Cutter muss noch getestet werde.
+
+[[Datei:Kleiner Behälter LaserCutter.png|miniatur|800px|ohne|Zeichnung eines kleinen Behälters für den Lasercutter (4 mm Material)]]
+
+
+===Software===
+Zum Testen und Entwickeln wäre die Arduino Software empfehlenswert.
+Später evtl eigene C Software um deterministisches Verhalten zu erreichen.
+
+= Projektteilnehmer =
+
+ - Christoph Hofbauer
+ - Matthias Nagl
+ - Dmitrii Cetvericov
+ - Stefan Schuhbäck
+
+
+= Kontakt =
+
+Über den Dozenten

@@ -47,7 +47,7 @@ Bei der Herstellung der Version Schreibtisch steht das 3D-Drucken im Vordergrund
 
 Auf Grund der Bauteilgeometrie sowie der, vor allem durch das im Vorratsbehälter befindliche Wasservolumen kann es vor allem bei sehr kleinen Pflanzen bzw. Pflanzen mit kleinen, leichten Blumentöpfen auf Grund der Gewichtskraft zum Umfallen der Pflanze kommen. Diesbezüglich bedarf es einer Justierung des Schwerpunkts, sprich des Vorratsbehälters, in Richtung der Pflanzenhochachse. Eine Alternative wäre die Verwendung eines zusätzlich montierbaren Sützfußes.
 
-[[Datei:http://faui7pi.informatik.uni-erlangen.de/mediawiki/images/c/cf/P%C3%9CVS_Version_Schreibtisch_SkizzeV1.0.JPG]]
+[[Datei:PÜVS_Version_Schreibtisch_SkizzeV1.0.JPG]]
 
 == Variante 2: XXL - Version==
 
@@ -89,7 +89,7 @@ Einstellrad oder Potiometer wäre von Vorteil um Böden zu Kalibrieren.
 Aufgrund der Größe des Wassertanks ist hier ein 3D-Drucken zu langwierig und aufwändig.
 Ein Gefäß aus dem Laser-Cutter muss noch getestet werde.
 
-[[Datei:http://faui7pi.informatik.uni-erlangen.de/mediawiki/images/a/aa/Kleiner_Beh%C3%A4lter_LaserCutter.png|miniatur|800px|ohne|Zeichnung eines kleinen Behälters für den Lasercutter (4 mm Material)]]
+[[Datei:Kleiner_Beh%C3%A4lter_LaserCutter.png|miniatur|800px|ohne|Zeichnung eines kleinen Behälters für den Lasercutter (4 mm Material)]]
 
 
 ===Software===

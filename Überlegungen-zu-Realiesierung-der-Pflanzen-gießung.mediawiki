@@ -96,14 +96,3 @@ Ein Gefäß aus dem Laser-Cutter muss noch getestet werde.
 Zum Testen und Entwickeln wäre die Arduino Software empfehlenswert.
 Später evtl eigene C Software um deterministisches Verhalten zu erreichen.
 
-= Projektteilnehmer =
-
- - Christoph Hofbauer
- - Matthias Nagl
- - Dmitrii Cetvericov
- - Stefan Schuhbäck
-
-
-= Kontakt =
-
-Über den Dozenten
